@@ -2,7 +2,10 @@
 
 int main()
 {
-    int a;
-    a="Michelle"; 
-    printf("Hello %s\n", a);
+    int a, b;
+    a="Michelle";
+    b="Python";
+    printf("Hello %s\n dan bahasa pemograman favoritnya adalah %s\
+        n", a, b);
+
 }
